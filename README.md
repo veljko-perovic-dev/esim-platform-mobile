@@ -34,8 +34,6 @@ flowchart TB
     Services --> Phone[(Phone<br/>secure storage, location)]
 ```
 
-Each layer knows only the one below it. When something has to go the other way, for example when the login expires, it sends an [event](02-events).
-
-**The rules are in services, not in screens.** That way I can test them without a phone: which eSIM to choose, when to renew the login, what to delete after logout.
-
-**The server has the last word.** The price, the PIN and the user's rights are checked there, because anything on the phone can be changed.
+- **Each layer knows only the one below it.** When something has to go the other way, for example when the login expires, it sends an [event](02-events).
+- **The rules are in services, not in screens.** Which eSIM to choose or when to renew the login can be tested without a phone.
+- **The server has the last word.** The price, the PIN and the user's rights are checked there, because anything on the phone can be changed.
