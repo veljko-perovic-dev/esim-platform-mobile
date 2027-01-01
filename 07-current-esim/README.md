@@ -6,7 +6,7 @@ You can have an eSIM for Spain, one for Europe and one from an old trip. When yo
 
 1. Only one works in this country, so take it
 2. You already chose one for this country
-3. One was used recently and the others weren't
+3. One was used at least a week after the others
 4. Otherwise ask, and remember the answer
 
 I would rather ask than guess. A wrong choice costs money or leaves you without internet, and a question costs two seconds.
