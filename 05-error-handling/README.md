@@ -8,4 +8,4 @@ So every error goes through [one service](ErrorService.ts). It makes two texts, 
 - **Severity** says how bad it is. A wrong password stays in the log, a failed purchase [comes to our Teams channel](teamsWebhook.ts).
 - **Each main screen has its own [boundary](FeatureErrorBoundary.tsx).** When one crashes, the rest of the app works.
 
-Emails, tokens and PINs are removed before anything is saved. The same error is sent at most once in 30 seconds, because nobody reads a channel full of the same message.
+Passwords, tokens and PINs are removed and emails are hidden before anything is saved. The same error is sent at most once in 30 seconds, because nobody reads a channel full of the same message.
